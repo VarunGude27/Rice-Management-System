@@ -1,0 +1,195 @@
+<!-- ================= BEFORE LOGIN ================= -->
+
+<div *ngIf="!isCustomerLoggedIn && !isOwnerLoggedIn">
+
+    <nz-header
+            class="main-header"
+            nz-row
+            nzType="flex"
+            style="background-color: #1677ff;">
+
+        <!-- LOGO / TITLE -->
+
+        <div>
+            <h2 style="color: white; margin-bottom: 20px;">
+                Rice Management System
+            </h2>
+        </div>
+
+        <!-- NAVIGATION -->
+
+        <div class="nav-links">
+
+            <a
+                    style="margin-bottom: 20px;"
+                    nz-button
+                    nzType="link"
+                    routerLink="/home"
+                    routerLinkActive="active">
+
+                Home
+            </a>
+
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/register"
+                    routerLinkActive="active">
+
+                Register
+            </a>
+            
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/login"
+                    routerLinkActive="active">
+
+                Login
+            </a>
+
+        </div>
+
+    </nz-header>
+
+</div>
+
+
+
+<!-- ================= CUSTOMER NAVBAR ================= -->
+
+<div *ngIf="isCustomerLoggedIn">
+
+    <nz-header
+            class="main-header"
+            nz-row
+            nzType="flex"
+            style="background-color: #1677ff;">
+
+        <!-- TITLE -->
+
+        <div>
+            <h2 style="color: white; padding-left: 10px;">
+                Rice Management System
+            </h2>
+        </div>
+
+        <!-- NAVIGATION -->
+
+        <div class="nav-links">
+
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/customer/dashboard"
+                    routerLinkActive="active">
+
+                Dashboard
+            </a>
+
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/customer/rices"
+                    routerLinkActive="active">
+
+                Browse Rice
+            </a>
+
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/customer/orders"
+                    routerLinkActive="active">
+
+                My Orders
+            </a>
+
+            <a
+                    nz-button
+                    nzType="link"
+                    (click)="logout()"
+                    routerLinkActive="active">
+
+                Logout
+            </a>
+
+        </div>
+
+    </nz-header>
+
+</div>
+
+
+
+<!-- ================= OWNER NAVBAR ================= -->
+
+<div *ngIf="isOwnerLoggedIn">
+
+    <nz-header
+            class="main-header"
+            nz-row
+            nzType="flex"
+            style="background-color: #1677ff;">
+
+        <!-- TITLE -->
+
+        <div>
+            <h2 style="color: white; padding-left: 10px;">
+                Rice Management System
+            </h2>
+        </div>
+
+        <!-- NAVIGATION -->
+
+        <div class="nav-links">
+
+            
+
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/owner/add-rice"
+                    routerLinkActive="active">
+
+                Add Rice
+            </a>
+
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/owner/rices"
+                    routerLinkActive="active">
+
+                My Rice
+            </a>
+
+            <a
+                    nz-button
+                    nzType="link"
+                    routerLink="/owner/orders"
+                    routerLinkActive="active">
+
+                Orders
+            </a>
+
+            <a
+                    nz-button
+                    nzType="link"
+                    (click)="logout()"
+                    routerLinkActive="active">
+
+                Logout
+            </a>
+
+        </div>
+
+    </nz-header>
+
+</div>
+
+
+
+<!-- ================= ROUTER OUTLET ================= -->
+
+<router-outlet></router-outlet>

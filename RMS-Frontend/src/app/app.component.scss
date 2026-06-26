@@ -1,0 +1,33 @@
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding: 0 24px;
+  background-color: rgb(7, 105, 196);
+  box-shadow: 0 0px 0px rgba(0, 0, 0, 0.15);
+}
+
+.nav-links {
+  
+  a {
+    color: white !important;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 6px;
+    transform: translateY(-8px);
+    cursor: pointer;
+
+    &:hover {
+
+      background-color: black;
+      transform: translateY(-5px);
+
+      &.active {
+        color: white !important;
+        font-weight: 600;
+      }
+    }
+  }
+}

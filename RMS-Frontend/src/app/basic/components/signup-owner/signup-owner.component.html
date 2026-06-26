@@ -1,0 +1,73 @@
+<div class="signup-container">
+
+    <form nz-form [formGroup]="signupForm" (ngSubmit)="submitForm()">
+
+        <h2>Create Account</h2>
+
+        <!-- First Name -->
+        <nz-form-item>
+            <nz-form-control nzErrorTip="Enter first name">
+                <input nz-input placeholder="First Name" formControlName="firstName" />
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Last Name -->
+        <nz-form-item>
+            <nz-form-control nzErrorTip="Enter last name">
+                <input nz-input placeholder="Last Name" formControlName="lastName" />
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Email -->
+        <nz-form-item>
+            <nz-form-control nzErrorTip="Enter valid email">
+                <input nz-input placeholder="Email" formControlName="email" />
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Phone -->
+        <nz-form-item>
+            <nz-form-control nzErrorTip="Enter valid phone number">
+                <input nz-input placeholder="Phone Number" formControlName="phoneNumber" />
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Password -->
+        <nz-form-item>
+            <nz-form-control nzErrorTip="Enter password">
+                <nz-input-group [nzSuffix]="suffixIcon">
+                    <input nz-input [type]="passwordVisible ? 'text' : 'password'" placeholder="Password"
+                        formControlName="password" />
+                </nz-input-group>
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Confirm Password -->
+        <nz-form-item>
+            <nz-form-control nzErrorTip="Confirm password">
+                <nz-input-group [nzSuffix]="confirmSuffixIcon">
+                    <input nz-input [type]="confirmPasswordVisible ? 'text' : 'password'" placeholder="Confirm Password"
+                        formControlName="confirmPassword" />
+                </nz-input-group>
+            </nz-form-control>
+        </nz-form-item>
+
+        <button nz-button nzType="primary" nzBlock>
+            Sign Up
+        </button>
+
+    </form>
+
+    <!-- Icons -->
+    <ng-template #suffixIcon>
+        <span nz-icon [nzType]="passwordVisible ? 'eye-invisible' : 'eye'" (click)="passwordVisible = !passwordVisible">
+        </span>
+    </ng-template>
+
+    <ng-template #confirmSuffixIcon>
+        <span nz-icon [nzType]="confirmPasswordVisible ? 'eye-invisible' : 'eye'"
+            (click)="confirmPasswordVisible = !confirmPasswordVisible">
+        </span>
+    </ng-template>
+
+</div>

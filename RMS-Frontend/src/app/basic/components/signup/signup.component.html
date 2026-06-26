@@ -1,0 +1,31 @@
+<div class="register-container">
+
+    <nz-card class="register-card">
+
+        <h2>Register As</h2>
+        <nz-tabset nzCentered>
+            <!--Admin Tab-->
+            <nz-tab nzTitle="Admin">
+                <div class="tab-content">
+                    <p style="font-size: 18px;">Create an Admin Account</p>
+                    <button nz-button nzType="primary" nzSize="large" routerLink="/signup-owner">
+                        <span nz-icon nzType="dashboard"></span>
+                        Admin
+                    </button>
+                </div>
+            </nz-tab>
+
+            <!--User Tab-->
+            <nz-tab nzTitle="User">
+                <div class="tab-content">
+                    <p style="font-size: 18px;">Create an User Account</p>
+                    <button nz-button style="background-color: rgb(52, 206, 52);" nzSize="large"
+                        routerLink="/signup-customer">
+                        <span nz-icon nzType="user"></span>
+                        User
+                    </button>
+                </div>
+            </nz-tab>
+        </nz-tabset>
+    </nz-card>
+</div>

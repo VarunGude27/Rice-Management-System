@@ -1,0 +1,74 @@
+nz-carousel {
+  height: 450px;
+}
+.carousel-slide {
+  height: 450px;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.slide1 {
+  background-image: url('/assets/images/Crop image.jpg');
+}
+
+.slide2 {
+  background-image: url('/assets/images/Rice Bag Warehouse.jpg');
+}
+
+.slide3 {
+
+  background-image: url('/assets/images/All Rice Bowl.jpg');
+}
+
+.carousel-slide h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.carousel-slide p {
+  font-size: 18px;
+  margin-bottom: 0px;
+}
+
+section h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.category-title{
+  text-align:center;
+  margin:15px 0;
+  font-size:28px;
+  font-weight:600;
+}
+
+.categories {
+  padding: 50px;
+  text-align: center;
+  background-color: blanchedalmond;
+}
+
+.categories h2 {
+  margin-bottom: 30px;
+}
+
+
+.features {
+  padding: 50px;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.footer {
+  background-color: #2f54eb;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

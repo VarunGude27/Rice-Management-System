@@ -1,0 +1,45 @@
+<div class="container">
+
+    <div class="login-card">
+
+        <h2>Rice Management System</h2>
+        <p>Please login to continue</p>
+
+        <form [formGroup]="loginForm" (ngSubmit)="submitForm()">
+
+            <!-- Email -->
+            <nz-form-item>
+                <nz-form-control nzErrorTip="Please enter your email!">
+                    <nz-input-group nzPrefixIcon="mail">
+                        <input nz-input formControlName="email" placeholder="Email" />
+                    </nz-input-group>
+                </nz-form-control>
+            </nz-form-item>
+
+            <!-- Password -->
+            <nz-form-item>
+                <nz-form-control nzErrorTip="Please enter your password!">
+                    <nz-input-group nzPrefixIcon="lock" [nzSuffix]="suffixTemplate">
+                        <input nz-input [type]="passwordVisible ? 'text' : 'password'" formControlName="password"
+                            placeholder="Password" />
+                    </nz-input-group>
+
+                    <!-- Toggle Icon Template -->
+                    <ng-template #suffixTemplate>
+                        <i nz-icon [nzType]="passwordVisible ? 'eye-invisible' : 'eye'" (click)="togglePassword()"
+                            style="cursor: pointer;"></i>
+                    </ng-template>
+                </nz-form-control>
+            </nz-form-item>
+
+
+            <!-- Login Button -->
+            <button nz-button nzType="primary" nzBlock>
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+</div>

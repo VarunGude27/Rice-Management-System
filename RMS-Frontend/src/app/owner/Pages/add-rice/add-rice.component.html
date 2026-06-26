@@ -1,0 +1,84 @@
+<nz-card nzTitle="Add Rice" class="rice-card">
+
+    <form nz-form [formGroup]="riceForm" (ngSubmit)="submitForm()">
+
+
+                <!-- Image Upload -->
+
+        <nz-form-item>
+            <nz-form-label>Rice Image</nz-form-label>
+
+            <nz-form-control>
+
+                <input
+                    type="file"
+                    accept="image/*"
+                    (change)="onFileSelected($event)">
+
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Image Preview -->
+
+        <div class="image-preview" *ngIf="imagePreview">
+            <img [src]="imagePreview" alt="Rice Preview">
+        </div>
+
+        <!-- Rice Name -->
+
+        <nz-form-item>
+            <nz-form-label nzRequired>Rice Name</nz-form-label>
+
+            <nz-form-control nzErrorTip="Rice Name is Required">
+                <input
+                    nz-input
+                    type="text"
+                    placeholder="Enter Rice Name"
+                    formControlName="riceName">
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Price -->
+
+        <nz-form-item>
+            <nz-form-label nzRequired>Price Per Kg</nz-form-label>
+
+            <nz-form-control nzErrorTip="Enter Valid Price">
+                <input
+                    nz-input
+                    type="number"
+                    placeholder="Enter Price"
+                    formControlName="pricePerKg">
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Quantity -->
+
+        <nz-form-item>
+            <nz-form-label nzRequired>Quantity Available</nz-form-label>
+
+            <nz-form-control nzErrorTip="Enter Valid Quantity">
+                <input
+                    nz-input
+                    type="number"
+                    placeholder="Enter Quantity"
+                    formControlName="quantityAvailable">
+            </nz-form-control>
+        </nz-form-item>
+
+        <!-- Submit -->
+
+        <div class="button-container">
+            <button
+                nz-button
+                nzType="primary"
+                [disabled]="riceForm.invalid">
+
+                Add Rice
+
+            </button>
+        </div>
+
+    </form>
+
+</nz-card>

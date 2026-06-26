@@ -1,0 +1,249 @@
+
+
+  <!-- ================= MAIN CONTENT ================= -->
+
+  <nz-layout>
+
+    <!-- HEADER -->
+
+    <nz-header class="header">
+
+      <div class="header-title">
+        Customer Dashboard
+      </div>
+
+      <div class="search-box">
+        <input
+          nz-input
+          placeholder="Search rice varieties">
+      </div>
+
+    </nz-header>
+
+    <!-- CONTENT -->
+
+    <nz-content class="content">
+
+      <!-- ===== TOP STATISTICS ===== -->
+
+      <div nz-row [nzGutter]="[16,16]">
+
+        <div nz-col nzSpan="6">
+
+          <nz-card class="stats-card">
+
+            <h1>120</h1>
+            <p>Total Orders</p>
+
+          </nz-card>
+
+        </div>
+
+        <div nz-col nzSpan="6">
+
+          <nz-card class="stats-card">
+
+            <h1>15</h1>
+            <p>Rice Varieties</p>
+
+          </nz-card>
+
+        </div>
+
+        <div nz-col nzSpan="6">
+
+          <nz-card class="stats-card">
+
+            <h1>08</h1>
+            <p>Pending Orders</p>
+
+          </nz-card>
+
+        </div>
+
+        <div nz-col nzSpan="6">
+
+          <nz-card class="stats-card">
+
+            <h1>95</h1>
+            <p>Delivered Orders</p>
+
+          </nz-card>
+
+        </div>
+
+      </div>
+
+      <!-- ===== RICE CARDS ===== -->
+
+      <div
+        nz-row
+        [nzGutter]="[16,16]"
+        class="section-space">
+
+        <div nz-col nzSpan="8">
+
+          <nz-card hoverable>
+
+            <img
+              alt="Basmati Rice"
+              src="https://images.unsplash.com/photo-1586201375761-83865001e31b?q=80&w=1000">
+
+            <nz-card-meta
+              nzTitle="Basmati Rice"
+              nzDescription="Premium quality basmati rice">
+            </nz-card-meta>
+
+          </nz-card>
+
+        </div>
+
+        <div nz-col nzSpan="8">
+
+          <nz-card hoverable>
+
+            <img
+              alt="Brown Rice"
+              src="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=80&w=1000">
+
+            <nz-card-meta
+              nzTitle="Brown Rice"
+              nzDescription="Healthy organic brown rice">
+            </nz-card-meta>
+
+          </nz-card>
+
+        </div>
+
+        <div nz-col nzSpan="8">
+
+          <nz-card hoverable>
+
+            <img
+              alt="Jasmine Rice"
+              src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?q=80&w=1000">
+
+            <nz-card-meta
+              nzTitle="Jasmine Rice"
+              nzDescription="Fresh jasmine rice">
+            </nz-card-meta>
+
+          </nz-card>
+
+        </div>
+
+      </div>
+
+      <!-- ===== RECENT ORDERS TABLE ===== -->
+
+      <div class="section-space">
+
+        <nz-card nzTitle="Recent Orders">
+
+          <nz-table #basicTable [nzData]="listOfData">
+
+            <thead>
+
+              <tr>
+                <th>Order ID</th>
+                <th>Rice Type</th>
+                <th>Quantity</th>
+                <th>Status</th>
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+              <tr *ngFor="let data of basicTable.data">
+
+                <td>{{ data.id }}</td>
+                <td>{{ data.rice }}</td>
+                <td>{{ data.quantity }}</td>
+                <td>{{ data.status }}</td>
+
+              </tr>
+
+            </tbody>
+
+          </nz-table>
+
+        </nz-card>
+
+      </div>
+
+      <!-- ===== ORDER STATUS ===== -->
+
+      <div class="section-space">
+
+        <nz-card nzTitle="Order Progress">
+
+          <p>Order Completion</p>
+
+          <nz-progress
+            [nzPercent]="75">
+          </nz-progress>
+
+        </nz-card>
+
+      </div>
+
+      <!-- ===== QUICK ACTIONS ===== -->
+
+      <div
+        nz-row
+        [nzGutter]="[16,16]"
+        class="section-space">
+
+        <div nz-col nzSpan="8">
+
+          <button
+            nz-button
+            nzType="primary"
+            nzBlock>
+
+            Place Order
+
+          </button>
+
+        </div>
+
+        <div nz-col nzSpan="8">
+
+          <button
+            nz-button
+            nzType="default"
+            nzBlock>
+
+            Download Invoice
+
+          </button>
+
+        </div>
+
+        <div nz-col nzSpan="8">
+
+          <button
+            nz-button
+            nzType="dashed"
+            nzBlock>
+
+            Update Profile
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </nz-content>
+
+    <!-- FOOTER -->
+
+    <nz-footer class="footer">
+
+      Rice Connect © 2026
+
+    </nz-footer>
+
+  </nz-layout>
