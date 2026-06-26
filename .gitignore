@@ -1,0 +1,19 @@
+# Angular
+RMS-Frontend/node_modules/
+RMS-Frontend/dist/
+
+# Spring Boot
+RMS-Backend/target/
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
