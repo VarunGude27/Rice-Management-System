@@ -38,7 +38,7 @@ Authentication
 - TypeScript
 - HTML
 - SCSS
-- Angular Material / NG-ZORRO
+- NG-ZORRO
 
 ### Backend
 - Spring Boot
@@ -117,44 +117,11 @@ Open:
 http://localhost:4200
 ```
 
----
-
-## 📸 Screenshots
-
-You can add screenshots of:
-
-- Home Page
-- Login Page
-- Registration Page
-- Customer Dashboard
-- Owner Dashboard
-- Browse Rice Page
-- Add Rice Page
-
----
-
-## 🔮 Future Enhancements
-
-- Shopping Cart
-- Online Payment Integration
-- Order Management
-- Rice Inventory Management
-- Search & Filter
-- Email Notifications
-- Customer Reviews
-- Admin Dashboard
-- Sales Reports
-- Invoice Generation
-
----
-
 ## 👨‍💻 Author
 
 **Your Name**
 
-GitHub: https://github.com/your-username
-
----
+GitHub: https://github.com/VarunGude27
 
 ## 📜 License
 
